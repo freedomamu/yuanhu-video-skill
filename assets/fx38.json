@@ -1,0 +1,70 @@
+{
+  "fps": 25,
+  "frames": 501,
+  "size": [
+    1920,
+    1080
+  ],
+  "windows": [
+    {
+      "source_shot": 10,
+      "start": 147,
+      "end": 161,
+      "key": "drops"
+    },
+    {
+      "source_shot": 11,
+      "start": 161,
+      "end": 176,
+      "key": "mist"
+    },
+    {
+      "source_shot": 13,
+      "start": 189,
+      "end": 203,
+      "key": "rain"
+    },
+    {
+      "source_shot": 21,
+      "start": 275,
+      "end": 285,
+      "key": "dust"
+    },
+    {
+      "source_shot": 22,
+      "start": 285,
+      "end": 293,
+      "key": "chips"
+    },
+    {
+      "source_shot": 26,
+      "start": 319,
+      "end": 325,
+      "key": "embers"
+    },
+    {
+      "source_shot": 27,
+      "start": 325,
+      "end": 333,
+      "key": "gold"
+    },
+    {
+      "source_shot": 28,
+      "start": 333,
+      "end": 341,
+      "key": "streaks"
+    },
+    {
+      "source_shot": 32,
+      "start": 362,
+      "end": 369,
+      "key": "points"
+    },
+    {
+      "source_shot": 34,
+      "start": 376,
+      "end": 383,
+      "key": "arc"
+    }
+  ]
+}

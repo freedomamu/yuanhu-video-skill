@@ -1,0 +1,580 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "target": [
+    37.4,
+    -1.7,
+    553.7
+  ],
+  "style": "Photorealistic Chinese residential interior design film, warm walnut, amber sidelighting, fine material grain, controlled highlights and cinematic depth. No collage, people, borders or watermarks.",
+  "shots": [
+    {
+      "id": 1,
+      "end": 31,
+      "zh": "桌边初光",
+      "en": "FIRST LIGHT",
+      "reference": 0,
+      "scene": "An extremely low angle across the far edge of a dark walnut dining table, just a thread of amber morning sunlight at the center of its edge. Deep indigo living room at dawn, a softly blurred curtain on the right. Visible fine grain below the edge. This is the reference still for all subsequent shots.",
+      "zoom": [
+        1.002,
+        1.049
+      ]
+    },
+    {
+      "id": 2,
+      "end": 51,
+      "zh": "户型手稿",
+      "en": "FLOOR PLAN SKETCH",
+      "reference": 1,
+      "scene": "An architect's drafting desk. UPPER 50%: square-on closeup of a landscape sheet of warm off-white tracing paper pinned upright on a softly lit neutral architect's board, almost filling the entire width and extending from near the top down to just ABOVE the arc. On it a very legible fine hand-sketched overhead residential floor plan in graphite: wide horizontal layout, two bedrooms on the left, one on the right, central living room with a curved sofa, round coffee table, open kitchen at the top, dining area, curved balcony at the bottom. Finely observed sketchy exploratory guidelines, smudges and hatchings, hand-drawn furniture and door swings, no letters. Two small metal clips hold the corners. LOWER 49%: extremely close smooth dark warm walnut rounded worktable, a long sharpened green drafting pencil and slim brass architect's ruler rest diagonally near the lower right well BELOW the clean uninterrupted sunlit arc. Soft morning studio.",
+      "zoom": [
+        1.002,
+        1.0255
+      ]
+    },
+    {
+      "id": 3,
+      "end": 73,
+      "zh": "户型平面图",
+      "en": "FLOOR PLAN",
+      "reference": 2,
+      "scene": "Retain the exact same apartment as the sketch reference: same scale, orientation, walls, doors, beds, dining table, curved sofa and balcony, unchanged camera, paper and desk. Replace hand-drawn pencil hatching by a precise inked architectural floor plan with thick exterior walls and fine timber shading. No dimension numbers or extra writing.",
+      "zoom": [
+        1.0255,
+        1.049
+      ]
+    },
+    {
+      "id": 4,
+      "end": 84,
+      "zh": "落笔成弧",
+      "en": "DRAWING THE CURVE",
+      "reference": 1,
+      "scene": "Real macro photograph of a designer's drawing in progress. Upper half is textured warm grey drawing paper, illuminated from the side. A dramatic diagonally held sharp dark pencil at the right, point touching the arc a quarter from the right edge, carbon dust specks in the light. The horizon is now a fine graphite curve exactly following the reference shape, defining a very detailed architectural charcoal sketch of a contemporary living room, arched opening and upholstered sofa occupying the lower half. Visible graphite grain and hatch. Not a literal sunset or desk.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 5,
+      "end": 94,
+      "zh": "晨光客厅",
+      "en": "MORNING LIGHT",
+      "reference": 1,
+      "scene": "Cut to the real living room from that architect's drawing. Hazy morning sun filters through pleated linen sheers to left; pale plaster, elegant walnut wall, wispy olive branches and amber glass pendant, shallow depth of field. The whole lower half is the rounded top of a cloud-soft ivory boucle sofa back close to camera, rim catching raking sunlight on the fine fabric weave.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 6,
+      "end": 106,
+      "zh": "整体厨房",
+      "en": "FITTED KITCHEN",
+      "reference": 1,
+      "scene": "UPPER 50%: An unmistakable real built-in designer kitchen, viewed straight along the surface of its island. Rich smoked oak full-height cabinetry, integrated black oven at left, backsplash of softly veined travertine lit from under the wall cupboards, a slim chrome gooseneck faucet over the rear counter, a small dark ceramic oil bottle, a warmly lit flank of window on the right. Horizontal rectilinear lines, luxurious contemporary residential editorial photograph, diffused slanting late morning light. LOWER 49%: the bare massive rounded kitchen island slab of light ivory natural quartzite with intricate warm fine veins catching a narrow glint, real honed stone, the slab's far rim is exactly the arc of the reference. No stools, no objects interrupt this edge.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 7,
+      "end": 112,
+      "zh": "木饰面选样",
+      "en": "WOOD VENEERS",
+      "reference": 1,
+      "scene": "A joinery studio. The entire lower half is a tactile architect's selection of real wood veneer samples, alternating strips of walnut, smoked oak, honey oak, ash arranged in subtly fanned rays and cut together along one identical shallow curve. Precisely continuous edge, dark warm studio, hint of an artisan's bench in the bokeh, lighting picks out the wood grains.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 8,
+      "end": 119,
+      "zh": "焦糖皮革",
+      "en": "CARAMEL LEATHER",
+      "reference": 1,
+      "scene": "Extreme macro of the rounded back cushion of an expensive caramel cognac leather sofa. The lower half is detailed glowing natural leather grain, one hand-sewn saddle stitch seam a few millimeters below the rim neatly echoes the same shallow arc; darker second sofa cushion and warm window light in the background. Tactile, editorial, authentic upholstery, leather fills lower half.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 9,
+      "end": 126,
+      "zh": "皮质沙发",
+      "en": "LEATHER SOFA",
+      "reference": 1,
+      "scene": "Look across the nearest camel leather sofa back at a full matching caramel brown leather three-seater sofa in the background with cushions, a white translucent curtain, walnut panelling and floor lamp. Residential lounge. Lower half: nearest curved saddle leather backrest of companion chair, rim precisely matched.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 10,
+      "end": 134,
+      "zh": "瓷碗木筷",
+      "en": "BOWL & CHOPSTICKS",
+      "reference": 1,
+      "scene": "An intimate fine still life in a Chinese dining nook. Above the rim in the background at left, a stack of celadon bowls on a dining hutch, soft light. Lower half: round dark warm walnut dining tabletop. On its near surface, in the lower left region fully BELOW the rim, an ivory glazed porcelain rice bowl and a distinct pair of dark wooden chopsticks resting on a small celadon chopstick rest to the right, crystal clear, familiar proportions, fully inside frame.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 11,
+      "end": 147,
+      "zh": "圆桌餐厅",
+      "en": "ROUND TABLE",
+      "reference": 1,
+      "scene": "A sunlit walnut dining room with woven oak dining chairs and low pendant lamp on the left, sideboard, sculptural ceramic vase out of focus. Lower half, a large polished circular smoked oak dining table, curved far edge and mellow reflected light, a folded linen napkin at lower left.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 12,
+      "end": 161,
+      "zh": "水槽龙头",
+      "en": "KITCHEN FAUCET",
+      "reference": 1,
+      "scene": "A brushed stainless high arch kitchen faucet on the left third above a designer sink in a walnut fitted kitchen. A distinct slim flowing jet of water drops from the spout into the sink, fine backlit droplets above the rim at x=30%. Lower half is the softly bowed nearer stainless steel satin sink apron, behind its fine rounded lit edge the water falls out of view. Amber and silvery highlights, precise industrial design.",
+      "zoom": [
+        1.002,
+        1.028
+      ],
+      "fx": [
+        0.39,
+        0.23,
+        0.265,
+        0.301,
+        0.452
+      ]
+    },
+    {
+      "id": 13,
+      "end": 176,
+      "zh": "备餐台",
+      "en": "PREP COUNTER",
+      "reference": 1,
+      "scene": "A sun-drenched prep zone of a modern oak kitchen with tap, vertical oak chopping boards and the suggestion of bowls in the background. Lower half is the far edge of a large ivory honed stone prep worktop. A little sprig of basil, a halved green lime, tiny drops of water near bottom right, below the arc.",
+      "zoom": [
+        1.028,
+        1.002
+      ],
+      "fx": [
+        0.19,
+        0.25,
+        0.22,
+        0.806,
+        0.62
+      ]
+    },
+    {
+      "id": 14,
+      "end": 189,
+      "zh": "圆弧石膏线",
+      "en": "CURVED CORNICE",
+      "reference": 1,
+      "scene": "Architectural detail, looking up at a custom curved white PLASTER CORNICE. Upper half a softly shadowed warm taupe plaster wall with delicate leaf shadows, lower half curved ivory hand-run gypsum moulding with two fine steps, its lit upper lip tracing exactly the reference curve with a soft hidden warm light behind it. Visible plaster texture, thin real moulding, no furniture or desk.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 15,
+      "end": 203,
+      "zh": "拱门玄关",
+      "en": "ARCHED ENTRY",
+      "reference": 1,
+      "scene": "A gently arching interior plaster doorway from the living room to an oak entrance hall, viewed from the hallway. Upper half shadowed warm plaster with limewash. The curve is the exact top edge of the broad shallow plaster opening. Below the curve a sun-washed entry with console, small round mirror, ceramic vessel and dark oak slats seen through that opening. No table in foreground.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 16,
+      "end": 218,
+      "zh": "定制餐边柜",
+      "en": "BUILT-IN SIDEBOARD",
+      "reference": 1,
+      "scene": "A tailored dark oak dining sideboard with fluted doors, warm backlit stone backsplash and niche, ceramics to the left, small sculptural table lamp on the right. The lower half is a near view of the continuous rounded walnut cabinet face, its top lit brass lip defining the exact reference arc with very fine regular vertical wood fluting below.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 17,
+      "end": 226,
+      "zh": "洗手台",
+      "en": "BATHROOM VANITY",
+      "reference": 1,
+      "scene": "A limestone vanity with a softly lit warm sand plaster wall behind, a brushed brass spout and basin mixer standing on the left and amber soap at right. Lower half depicts the silky off-white porcelain outside of a massive counter-top basin in close-up, the soft lit lip forming the same continuous shallow convex arc.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 18,
+      "end": 236,
+      "zh": "浴室圆镜",
+      "en": "ROUND MIRROR",
+      "reference": 1,
+      "scene": "A spa-like residential bathroom with one large fully visible backlit round mirror hung to the upper right on a limewashed beige wall, a little brushed brass mixer to the left, natural diffused light. Lower half: gently lit cream travertine vanity with a crisp shallow arc at its far rim, tiny pores, one fluffy rolled hand towel at lower left staying well beneath arc.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 19,
+      "end": 244,
+      "zh": "独立浴缸",
+      "en": "FREESTANDING TUB",
+      "reference": 1,
+      "scene": "An intimate low shot of the edge of a white freestanding bathtub in a private spa, with a graceful freestanding bronze curved bath spout high left and a slatted light patch on a stone wall, leafy branch at upper right. Lower half entirely filled with the sensuously matte white curved outer tub body, precisely lit round upper rim as the same pleasing shallow arc.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 20,
+      "end": 255,
+      "zh": "黄铜拉手",
+      "en": "BRASS HANDLES",
+      "reference": 1,
+      "scene": "Detail photograph of a bespoke walnut dresser. Upper background is dusky plastered wall with diagonal amber sunlight, top left faint ceramics. Lower half shows the real radiused upper edge of a bowed walnut cabinet with two detailed perfectly paired half-moon brushed golden brass handles centered on a thin vertical door seam, BELOW its narrow sunlit upper rim.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 21,
+      "end": 267,
+      "zh": "实木修边",
+      "en": "WOOD SHAPING",
+      "reference": 1,
+      "scene": "An intimate editorial macro photo of hand finishing solid oiled wood in a workshop. At upper right a small sharp bevel steel carving gouge with wood handle, tip barely touching the arc forming the top of a solid sculpted warm walnut rail which fills the entire lower half. One curled plane shaving and scattered flecks of sawdust rise into dramatic amber side light; rich copper wood fibers. Keep the center clear.",
+      "zoom": [
+        1.002,
+        1.028
+      ],
+      "fx": [
+        0.38,
+        0.54,
+        0.38,
+        0.735,
+        0.432
+      ]
+    },
+    {
+      "id": 22,
+      "end": 275,
+      "zh": "定制衣柜",
+      "en": "FITTED WARDROBE",
+      "reference": 1,
+      "scene": "Wardrobe in a private suite. Open walnut floor-to-ceiling custom wardrobe with hanging cream linen jackets on left and orderly softly lit shelves to the right. Dark neutral space in the middle. Lower half is a close-up of the shallow bowed edge and sandy textured fabric of an upholstered dressing bench in front.",
+      "zoom": [
+        1.028,
+        1.002
+      ],
+      "fx": [
+        0.115,
+        0.57,
+        0.47,
+        0.74,
+        0.54
+      ]
+    },
+    {
+      "id": 23,
+      "end": 285,
+      "zh": "楼梯扶手",
+      "en": "STAIR RAIL",
+      "reference": 1,
+      "scene": "Architectural close-up in a two-storey oak and plaster home. A curving flight of oak stairs rises to the upper right in softly blurred background. In sharp focus a rich polished walnut stair rail filling the bottom half and sweeping over the top of a lime plaster balustrade. Its upper edge is that identical very broad shallow arc in the reference. Warm raking light, visible grain, top edge tack sharp.",
+      "zoom": [
+        1.028,
+        1.002
+      ],
+      "fx": [
+        0.1,
+        0.61,
+        0.38,
+        0.42,
+        0.42
+      ]
+    },
+    {
+      "id": 24,
+      "end": 293,
+      "zh": "踏步灯",
+      "en": "STEP LIGHTS",
+      "reference": 1,
+      "scene": "A gently turning stone staircase with tiny recessed golden step lights leading up the left side of the upper frame in a warm ambient home. Lower half shows the nearest broad rounded limestone stair riser, a warm strip light recessed directly under its shallow curved upper nosing, casting softly down the travertine texture.",
+      "zoom": [
+        1.002,
+        1.028
+      ],
+      "fx": [
+        0.08,
+        0.45,
+        0.32,
+        0.4,
+        0.49
+      ]
+    },
+    {
+      "id": 25,
+      "end": 301,
+      "zh": "软包床头",
+      "en": "PADDED HEADBOARD",
+      "reference": 1,
+      "scene": "A close-up of a sophisticated softly upholstered bed headboard with warm neutral taupe suede and piped detail. Upper half is a dark walnut wall with a pair of round bedside globe lamps on either side. The exact lit arc forms the continuous top line of the plush headboard which completely fills the lower half. Just the soft corners of white pillows at bottom edge.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 26,
+      "end": 312,
+      "zh": "床头壁灯",
+      "en": "BEDSIDE SCONCE",
+      "reference": 1,
+      "scene": "In a calm residential bedroom a sculptural softly luminous brass wall sconce left, oak paneled wall behind and white bedding on right in bokeh. Lower half is the bowed lip of a richly oiled dark walnut bedside table with one book well below rim in lower right. Warm bedtime light.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 27,
+      "end": 319,
+      "zh": "轻纱窗帘",
+      "en": "SHEER CURTAINS",
+      "reference": 1,
+      "scene": "Light ivory sheers billow gently in side light inside a residential bedroom; softly shaded warm cream waves of fabric frame a diffused forest garden outside, warm chiaroscuro. Lower half a pale linen upholstered window seat with its graceful lightly glowing top edge matching the exact reference arc.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 28,
+      "end": 325,
+      "zh": "床品滚边",
+      "en": "LINEN PIPING",
+      "reference": 1,
+      "scene": "Intimate macro of freshly made bed linen. Lower half is a softly plumped ivory linen duvet with realistic weave, natural wrinkles and a narrow chestnut piping along the exact top edge of the curve. Softly blurred layers of cream bedroom pillows in the upper half with sidelight and soft taupe wall behind.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 29,
+      "end": 333,
+      "zh": "玻璃吊灯",
+      "en": "GLASS PENDANT",
+      "reference": 1,
+      "scene": "A close study of a luminous fluted amber glass pendant light in an oak-panelled dining room. A small matching pendant hanging to left in the background with milky bokeh. The nearest oversized finely ribbed translucent glass lampshade fills the lower half edge to edge; its gently domed top edge faithfully draws the shallow arc, glow passes through, tiny etched details, no tabletop.",
+      "zoom": [
+        1.002,
+        1.028
+      ],
+      "fx": [
+        0.14,
+        0.52,
+        0.39,
+        0.36,
+        0.51
+      ]
+    },
+    {
+      "id": 30,
+      "end": 341,
+      "zh": "弧形吊顶",
+      "en": "CURVED CEILING",
+      "reference": 1,
+      "scene": "Looking up at a beautifully crafted rounded drop ceiling with concealed cove lighting in a new-build living room. Upper half warm shadowed plaster ceiling with subtle recessed spotlights to the sides. Lower half sculpted white suspended plaster ceiling soffit, a narrow recessed warm glow spilling softly above its shallow arch matching exactly the reference horizon. A fine linear HVAC slot near lower right.",
+      "zoom": [
+        1.028,
+        1.002
+      ],
+      "fx": [
+        0.09,
+        0.95,
+        0.47,
+        0.5,
+        0.37
+      ]
+    },
+    {
+      "id": 31,
+      "end": 348,
+      "zh": "书房台灯",
+      "en": "DESK LAMP",
+      "reference": 1,
+      "scene": "Beautiful amber mushroom reading lamp lit on far left, soft floor-to-ceiling bookcases in the study behind. A radiused writing desk fills bottom half with its softly lit far rim matching the arc. A small open book and brass pen lie well below the curve in lower right. Softly golden pools of light.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 32,
+      "end": 356,
+      "zh": "家庭书房",
+      "en": "HOME STUDY",
+      "reference": 1,
+      "scene": "An inviting home library with built-in oak bookcases, subtle vertical lights, art books and a tall window to right in upper half. Elegant muted wood palette. In foreground a large olive leather desk blotter with fine satin piping, soft natural texture and curved back edge filling lower half. A black fountain pen in lower left.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 33,
+      "end": 362,
+      "zh": "夜间床头",
+      "en": "BEDSIDE AT NIGHT",
+      "reference": 1,
+      "scene": "Night in the master bedroom with two small glowing warm rice-paper pendant lamps either side, midnight-blue wall, dramatic restful shadows. Lower half a finely channeled russet velvet headboard with top curve edged by warm backlight. A suggestion of linen pillows along the bottom.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 34,
+      "end": 369,
+      "zh": "步入式衣帽间",
+      "en": "WALK-IN CLOSET",
+      "reference": 1,
+      "scene": "High quality walk-in wardrobe seen straight on. Upper half two banks of lit glass-fronted closets converging symmetrically with elegant garments. Lower half a close view of the radiused warm ivory leather jewelry island top and edge, fine stitch, open small watch tray to lower left well below horizon.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 35,
+      "end": 376,
+      "zh": "藤编吊灯",
+      "en": "RATTAN PENDANT",
+      "reference": 1,
+      "scene": "A pair of golden woven rattan pendant lamps at a dinner gathering, dark oak cabinetry and warm bokeh in the upper corners. The lower half is a macro shot of a huge finely woven rattan shade curving gently exactly along the horizon, honey light glowing from within through detailed open basket weave; a second small matching pendant in upper left.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 36,
+      "end": 383,
+      "zh": "客厅灯槽",
+      "en": "COVE LIGHTING",
+      "reference": 1,
+      "scene": "Evening in a minimalist warm contemporary living room. The shallow arc is a luminous concealed curved plaster cove overhead, upper half dusky warm plain plaster ceiling, lower half reveals an oak paneled TV wall with dark screen, an elegant floor lamp on left, a dusk blue window, part of a sofa at the bottom. Like looking through a large shallow opening into the living room.",
+      "zoom": [
+        1.002,
+        1.028
+      ],
+      "fx": [
+        0.28,
+        0.94,
+        0.53,
+        0.5,
+        0.38
+      ]
+    },
+    {
+      "id": 37,
+      "end": 389,
+      "zh": "休闲单椅",
+      "en": "LOUNGE CHAIR",
+      "reference": 1,
+      "scene": "Reading corner at blue hour. One caramel tan lounge chair in full silhouette in soft light in upper left background, an elegant lit floor lamp and blue sheer drapery on right. Lower half is an intimate view over the curved soft dark olive velvet backrest of its matching chair. Bronze rim light on the edge and fine fibers.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 38,
+      "end": 394,
+      "zh": "日光客厅",
+      "en": "DAYLIT LIVING ROOM",
+      "reference": 1,
+      "scene": "Bright natural afternoon daylight entering a real Chinese contemporary living room with ceiling-height linen sheers, a wood-panel wall, sculptural paper floor lamp at left, cream modular sofa and olive tree at right. The lower half is the curved edge and natural grain of a broad round oak coffee table in the foreground, without anything crossing its far arc.",
+      "zoom": [
+        1.002,
+        1.028
+      ]
+    },
+    {
+      "id": 39,
+      "end": 399,
+      "zh": "暮色客厅",
+      "en": "LIVING ROOM AT DUSK",
+      "reference": 1,
+      "scene": "A cinematic sunset living room overlooking distant hills and a lake through floor to ceiling glass, a glowing paper lantern to the left and low warm sofa, narrow dreamy copper sunset with the blue of the evening, serene. The lower half an empty rounded walnut tea table finely lit along its far edge. Set up the match cut to the television at night.",
+      "zoom": [
+        1.028,
+        1.002
+      ]
+    },
+    {
+      "id": 40,
+      "end": 501,
+      "zh": "夏语空间设计",
+      "en": "XIAYU SPACE DESIGN",
+      "reference": 1,
+      "scene": "Blue hour, front-on living room. Warm walnut coffee table fills lower half. Small dark tea cup at lower right, below the rim. Warm lantern left, blue curtains right, smoked oak TV wall. Entire TV visible, centered between x=26% and 74%, top at y=4%, bottom y=45%, with a perfectly flat pure black screen free of reflections. All lettering is exclusively on the television.",
+      "zoom": [
+        1.002,
+        1.028
+      ],
+      "tv": true,
+      "tag_zh": "更懂你的美",
+      "tag_en": "Beauty that understands you",
+      "reveal": [
+        [
+          0.31,
+          0.119,
+          0.69,
+          0.291,
+          4,
+          36
+        ],
+        [
+          0.31,
+          0.291,
+          0.69,
+          0.423,
+          29,
+          36
+        ]
+      ],
+      "ease_until": 0.92
+    }
+  ]
+}

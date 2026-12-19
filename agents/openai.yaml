@@ -1,0 +1,4 @@
+interface:
+  display_name: "yuanhu-video"
+  short_description: "拆解参考片，锁定同一道浅弧，制作双语卡点视频并精修音乐和品牌片尾"
+  default_prompt: "请用 $yuanhu-video 按我的参考片制作圆弧匹配剪辑，逐镜检查真实弧边和双语标题，保留指定配乐与品牌标志。"

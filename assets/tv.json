@@ -1,0 +1,42 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "frames": 501,
+  "start": 399,
+  "screen": [
+    540,
+    72,
+    848,
+    350
+  ],
+  "clean_strip": [
+    1320,
+    72,
+    32,
+    350
+  ],
+  "tagline": [
+    714,
+    278,
+    500,
+    144
+  ],
+  "tag_offset_y": -50,
+  "tag_start": 29,
+  "logo_box": [
+    548,
+    116,
+    828,
+    126
+  ],
+  "logo_fit": 0.895,
+  "logo_start": 4,
+  "logo_fade": 36,
+  "zoom_gain": 0.025948,
+  "center_rise": 9.1,
+  "move_fraction": 0.92,
+  "crf": 14
+}
